@@ -1,0 +1,192 @@
+// Generado por tools/drones.mjs; no se edita a mano.
+part of 'nd.dart';
+
+const drones = <String, Dron>{
+  'mini5pro': Dron('mini5pro', 'Mini 5 Pro', 'Mini', 'https://www.dji.com/mini-5-pro/specs', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1"', mm: 24, campo: 84, aperturas: [1.8], mbps: 130, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 12800, 6400), Perfil('D-Log M', 100, 3200, 3200), Perfil('HLG', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 240], [120, 240], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400)]),
+  ]),
+  'mini4pro': Dron('mini4pro', 'Mini 4 Pro', 'Mini', 'https://www.dji.com/mini-4-pro/specs', juegoOficial: [16, 64, 256], nota: 'En modo Noche el ISO va de 800 a 12800.', camaras: [
+    Camara('Principal', '1/1.3"', mm: 24, campo: 82.1, aperturas: [1.7], mbps: 150, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 100, 200], [100, 200], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 100], [100], 8294400)]),
+  ]),
+  'mini4k': Dron('mini4k', 'Mini 4K', 'Mini', 'https://store.dji.com/product/dji-mini-4k', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: null, campo: null, aperturas: [2.8], mbps: 100, mbpsReal: null, lento: '4 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30, 48, 50, 60], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+  ]),
+  'mini3pro': Dron('mini3pro', 'Mini 3 Pro', 'Mini', 'https://www.dji.com/support/product/mini-3-pro', juegoOficial: [16, 64, 256], nota: 'También graba en D-Cinelike; DJI no da un ISO aparte para ese modo.', camaras: [
+    Camara('Principal', '1/1.3"', mm: 24, campo: 82.1, aperturas: [1.7], mbps: 150, mbpsReal: null, lento: '2 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [120], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400)]),
+  ]),
+  'mini3': Dron('mini3', 'Mini 3', 'Mini', 'https://www.dji.com/mini-3/specs', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/1.3"', mm: 24, campo: 82.1, aperturas: [1.7], mbps: 100, mbpsReal: null, lento: '2 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+  ]),
+  'mini2': Dron('mini2', 'Mini 2', 'Mini', 'https://www.dji.com/support/product/mini-2', juegoOficial: null, nota: 'DJI dice que en este dron no se cambia el filtro del lente: un ND sería de otra marca.', camaras: [
+    Camara('Principal', '1/2.3"', mm: 24, campo: 83, aperturas: [2.8], mbps: 100, mbpsReal: null, lento: '4 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30, 48, 50, 60], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+  ]),
+  'mini2se': Dron('mini2se', 'Mini 2 SE', 'Mini', 'https://www.dji.com/mini-2-se/specs', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: 24, campo: 83, aperturas: [2.8], mbps: 40, mbpsReal: null, lento: '4 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30], [], 4161600)]),
+  ]),
+  'minise': Dron('minise', 'Mini SE', 'Mini', 'https://www.dji.com/support/product/mini-se', juegoOficial: null, nota: 'DJI dice que en este dron no se cambia el filtro del lente: un ND sería de otra marca.', camaras: [
+    Camara('Principal', '1/2.3"', mm: 24, campo: 83, aperturas: [2.8], mbps: 40, mbpsReal: null, lento: '4 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30], [], 4161600)]),
+  ]),
+  'mavicmini': Dron('mavicmini', 'Mavic Mini', 'Mini', 'https://www.dji.com/support/product/mavic-mini', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: 24, campo: 83, aperturas: [2.8], mbps: 40, mbpsReal: null, lento: '4 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30], [], 4161600)]),
+  ]),
+  'mavic4pro': Dron('mavic4pro', 'Mavic 4 Pro', 'Mavic', 'https://www.dji.com/mavic-4-pro/specs', juegoOficial: null, nota: 'La versión Creator de 512 GB graba además en ALL-I, hasta 1200 Mb/s.', camaras: [
+    Camara('Principal 28 mm', '4/3', mm: 28, campo: 72, aperturas: [2, 2.8, 4, 5.6, 8, 11], mbps: 180, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 12800, 6400), Perfil('D-Log', 400, 6400, 3200), Perfil('D-Log M', 100, 6400, 3200), Perfil('HLG', 100, 6400, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('4K DCI', '4096×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8847360), Modo('6K', '6016×3384', [24, 25, 30, 48, 50, 60], [], 20358144), Modo('4K vertical', '2160×3840', [24, 25, 30, 48, 50, 60], [], 8294400)]),
+    Camara('Tele 70 mm', '1/1.3"', mm: 70, campo: 35, aperturas: [2.8], mbps: 180, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 12800, 6400), Perfil('D-Log', 400, 3200, 3200), Perfil('D-Log M', 100, 3200, 3200), Perfil('HLG', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('2.7K vertical', '1512×2688', [24, 25, 30, 48, 50, 60], [], 4064256)]),
+    Camara('Tele 168 mm', '1/1.5"', mm: 168, campo: 15, aperturas: [2.8], mbps: 180, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 12800, 6400), Perfil('D-Log', 400, 3200, 3200), Perfil('D-Log M', 100, 3200, 3200), Perfil('HLG', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 100], [100], 8294400), Modo('2.7K vertical', '1512×2688', [24, 25, 30, 48, 50, 60], [], 4064256)]),
+  ]),
+  'mavic3pro': Dron('mavic3pro', 'Mavic 3 Pro', 'Mavic', 'https://www.dji.com/mavic-3-pro/specs', juegoOficial: null, nota: 'En modo Noche el ISO va de 800 a 12800. La versión Cine graba además en ProRes.', camaras: [
+    Camara('Principal 24 mm', '4/3', mm: 24, campo: 84, aperturas: [2.8, 4, 5.6, 8, 11], mbps: 200, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log', 400, 1600, 1600), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 200], [120, 200], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('4K DCI', '4096×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8847360), Modo('5.1K', '5120×2700', [24, 25, 30, 48, 50], [], 13824000)]),
+    Camara('Tele 70 mm', '1/1.3"', mm: 70, campo: 35, aperturas: [2.8], mbps: 160, mbpsReal: null, lento: '2 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400)]),
+    Camara('Tele 166 mm', '1/2"', mm: 166, campo: 15, aperturas: [3.4], mbps: 160, mbpsReal: null, lento: '2 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 50, 60], [], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 50, 60], [], 8294400)]),
+  ]),
+  'mavic3': Dron('mavic3', 'Mavic 3', 'Mavic', 'https://www.dji.com/support/product/mavic-3', juegoOficial: null, nota: 'DJI solo publica el ISO de video en general. El de D-Log se tomó del Mavic 3 Classic. La versión Cine graba además en ProRes.', camaras: [
+    Camara('Principal 24 mm', '4/3', mm: 24, campo: 84, aperturas: [2.8, 4, 5.6, 8, 11], mbps: 200, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log', 400, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 200], [120, 200], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('4K DCI', '4096×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8847360), Modo('5.1K', '5120×2700', [24, 25, 30, 48, 50], [], 13824000)]),
+    Camara('Tele 162 mm', '1/2"', mm: 162, campo: 15, aperturas: [4.4], mbps: null, mbpsReal: null, lento: '2 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('FHD', '1920×1080', [25, 30, 50], [], 2073600), Modo('4K', '3840×2160', [25, 30, 50], [], 8294400)]),
+  ]),
+  'mavic3classic': Dron('mavic3classic', 'Mavic 3 Classic', 'Mavic', 'https://www.dji.com/support/product/mavic-3-classic', juegoOficial: null, nota: 'En modo Noche el ISO va de 800 a 12800.', camaras: [
+    Camara('Principal', '4/3', mm: 24, campo: 84, aperturas: [2.8, 4, 5.6, 8, 11], mbps: 200, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log', 400, 1600, 1600), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 200], [120, 200], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('4K DCI', '4096×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8847360), Modo('5.1K', '5120×2700', [24, 25, 30, 48, 50], [], 13824000)]),
+  ]),
+  'mavic2pro': Dron('mavic2pro', 'Mavic 2 Pro', 'Mavic', 'https://www.dji.com/mavic-2/info', juegoOficial: null, nota: 'También graba en D-Log M y HLG; DJI no da un ISO aparte para esos modos.', camaras: [
+    Camara('Principal', '1"', mm: 28, campo: 77, aperturas: [2.8, 4, 5.6, 8, 11], mbps: 100, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+  ]),
+  'mavic2zoom': Dron('mavic2zoom', 'Mavic 2 Zoom', 'Mavic', 'https://www.dji.com/mavic-2/info', juegoOficial: null, nota: 'Al acercar el zoom entra menos luz: por eso los dos extremos van aparte. También graba en D-Cinelike.', camaras: [
+    Camara('Zoom en 24 mm', '1/2.3"', mm: 24, campo: 83, aperturas: [2.8], mbps: 100, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+    Camara('Zoom en 48 mm', '1/2.3"', mm: 48, campo: null, aperturas: [3.8], mbps: 100, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+  ]),
+  'mavicpro': Dron('mavicpro', 'Mavic Pro', 'Mavic', 'https://www.dji.com/mavic/info', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: 26, campo: 78.8, aperturas: [2.2], mbps: 60, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('HD', '1280×720', [24, 25, 30, 48, 50, 60, 120], [], 921600), Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 96], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400), Modo('4K DCI', '4096×2160', [24], [], 8847360)]),
+  ]),
+  'mavicproplatinum': Dron('mavicproplatinum', 'Mavic Pro Platinum', 'Mavic', 'https://www.dji.com/support/product/mavic-pro-platinum', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: 26, campo: 78.8, aperturas: [2.2], mbps: 60, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('HD', '1280×720', [24, 25, 30, 48, 50, 60, 120], [], 921600), Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 96], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400), Modo('4K DCI', '4096×2160', [24], [], 8847360)]),
+  ]),
+  'air3s': Dron('air3s', 'Air 3S', 'Air', 'https://www.dji.com/air-3s/specs', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal 24 mm', '1"', mm: 24, campo: 84, aperturas: [1.8], mbps: 130, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 12800, 6400), Perfil('D-Log M', 100, 3200, 3200), Perfil('HLG', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 240], [120, 240], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('2.7K vertical', '1512×2688', [24, 25, 30, 48, 50, 60], [], 4064256)]),
+    Camara('Tele 70 mm', '1/1.3"', mm: 70, campo: 35, aperturas: [2.8], mbps: 130, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 12800, 6400), Perfil('D-Log M', 100, 3200, 3200), Perfil('HLG', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 240], [120, 240], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 120], [120], 8294400), Modo('2.7K vertical', '1512×2688', [24, 25, 30, 48, 50, 60], [], 4064256)]),
+  ]),
+  'air3': Dron('air3', 'Air 3', 'Air', 'https://www.dji.com/support/product/air-3', juegoOficial: null, nota: 'En modo Noche el ISO va de 800 a 12800.', camaras: [
+    Camara('Principal 24 mm', '1/1.3"', mm: 24, campo: 82, aperturas: [1.7], mbps: 150, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 100, 200], [100, 200], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 100], [100], 8294400), Modo('FHD vertical', '1080×1920', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K vertical', '1512×2688', [24, 25, 30, 48, 50, 60], [], 4064256)]),
+    Camara('Tele 70 mm', '1/1.3"', mm: 70, campo: 35, aperturas: [2.8], mbps: 150, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600), Perfil('HLG', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 100, 200], [100, 200], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 100], [100], 8294400), Modo('FHD vertical', '1080×1920', [24, 25, 30, 48, 50, 60], [], 2073600), Modo('2.7K vertical', '1512×2688', [24, 25, 30, 48, 50, 60], [], 4064256)]),
+  ]),
+  'air2s': Dron('air2s', 'Air 2S', 'Air', 'https://www.dji.com/support/product/air-2s', juegoOficial: null, nota: 'Trae una sola cámara; lo que acerca es zoom digital, así que no cambia el filtro. Con ISO automático llega a 3200 (800 en D-Log M).', camaras: [
+    Camara('Principal', '1"', mm: 22, campo: 88, aperturas: [2.8], mbps: 150, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400), Modo('5.4K', '5472×3078', [24, 25, 30], [], 16842816)]),
+  ]),
+  'mavicair2': Dron('mavicair2', 'Mavic Air 2', 'Air', 'https://www.dji.com/support/product/mavic-air-2', juegoOficial: null, nota: 'También graba en D-Cinelike, y en HDR a 24, 25 y 30.', camaras: [
+    Camara('Principal', '1/2"', mm: 24, campo: 84, aperturas: [2.8], mbps: 120, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120, 240], [], 2073600), Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60], [], 4064256), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400)]),
+  ]),
+  'mavicair': Dron('mavicair', 'Mavic Air', 'Air', 'https://www.dji.com/support/product/mavic-air', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: 24, campo: 85, aperturas: [2.8], mbps: 100, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('HD', '1280×720', [24, 25, 30, 48, 50, 60, 120], [], 921600), Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30, 48, 50, 60], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30], [], 8294400)]),
+  ]),
+  'fpv': Dron('fpv', 'DJI FPV', 'FPV y Avata', 'https://www.dji.com/support/product/dji-fpv', juegoOficial: null, nota: 'También graba en D-Cinelike.', camaras: [
+    Camara('Principal', '1/2.3"', mm: 14.66, campo: 150, aperturas: [2.8], mbps: 120, mbpsReal: 154, lento: '1/50 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 12800, 12800)],
+      modos: [Modo('FHD', '1920×1080', [50, 60, 100, 120], [], 2073600), Modo('4K', '3840×2160', [50, 60], [], 8294400)]),
+  ]),
+  'avata360': Dron('avata360', 'Avata 360', 'FPV y Avata', 'https://www.dji.com/avata-360/specs', juegoOficial: null, nota: 'En algunos modos de 360 el ISO llega a 25600.', camaras: [
+    Camara('Un lente', '1/1.1"', mm: 7.8, campo: 200, aperturas: [1.9], mbps: 180, mbpsReal: null, lento: '1/25 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 12800, 12800), Perfil('D-Log M', 100, 12800, 12800)],
+      modos: [Modo('2.7K', '2688×1512', [24, 25, 30, 48, 50, 60, 100, 120], [], 4064256), Modo('2.7K 4:3', '2688×2016', [24, 25, 30, 48, 50, 60, 100, 120], [], 5419008), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400), Modo('4K 4:3', '3840×2880', [24, 25, 30, 48, 50, 60], [], 11059200)]),
+    Camara('360', '1/1.1"', mm: 7.8, campo: null, aperturas: [1.9], mbps: 180, mbpsReal: null, lento: '1/25 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 12800, 12800), Perfil('D-Log M', 100, 12800, 12800)],
+      modos: [Modo('4K 360', '3840×1920', [100], [], 7372800), Modo('6K 360', '6000×3000', [24, 25, 30, 48, 50, 60], [], 18000000), Modo('8K 360', '7680×3840', [24, 25, 30, 48, 50, 60], [], 29491200)]),
+  ]),
+  'avata2': Dron('avata2', 'Avata 2', 'FPV y Avata', 'https://www.dji.com/avata-2/specs', juegoOficial: null, nota: 'También graba en D-Log M; DJI no da un ISO aparte para ese modo.', camaras: [
+    Camara('Principal', '1/1.3"', mm: 12, campo: 155, aperturas: [2.8], mbps: 130, mbpsReal: null, lento: '1/30 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 25600, 25600)],
+      modos: [Modo('1080p 4:3', '1440×1080', [30, 50, 120], [], 1555200), Modo('FHD', '1920×1080', [30, 50, 120], [], 2073600), Modo('2.7K', '2688×1512', [30, 50, 120], [], 4064256), Modo('2.7K 4:3', '2688×2016', [30, 50, 60], [], 5419008), Modo('4K', '3840×2160', [30, 50, 60, 100], [], 8294400), Modo('4K 4:3', '3840×2880', [30, 50, 60], [], 11059200)]),
+  ]),
+  'avata': Dron('avata', 'Avata', 'FPV y Avata', 'https://www.dji.com/support/product/avata', juegoOficial: null, nota: 'Con ISO automático llega a 6400. También graba en D-Cinelike.', camaras: [
+    Camara('Principal', '1/1.7"', mm: 12.7, campo: 155, aperturas: [2.8], mbps: 150, mbpsReal: null, lento: '1/50 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 25600, 25600)],
+      modos: [Modo('1080p', '', [30, 50, 60, 100, 120], [], 2073600), Modo('2.7K', '', [30, 50, 60, 100, 120], [], 4161600), Modo('4K', '', [30, 50, 60], [], 8294400)]),
+  ]),
+  'flip': Dron('flip', 'Flip', 'Neo, Flip y Spark', 'https://www.dji.com/flip/specs', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/1.3"', mm: 24, campo: 82.1, aperturas: [1.7], mbps: 150, mbpsReal: null, lento: null, rapido: null,
+      perfiles: [Perfil('Normal', 100, 6400, 6400), Perfil('D-Log M', 100, 1600, 1600)],
+      modos: [Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 100], [], 2073600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60, 100], [], 8294400), Modo('FHD vertical', '1080×1920', [24, 25, 30], [], 2073600), Modo('2.7K vertical', '1512×2688', [24, 25, 30], [], 4064256)]),
+  ]),
+  'neo2': Dron('neo2', 'Neo 2', 'Neo, Flip y Spark', 'https://www.dji.com/neo-2/specs', juegoOficial: null, nota: 'Los 100 cuadros solo salen con control o mando de movimiento, y el 4:3 solo con gafas.', camaras: [
+    Camara('Principal', '1/2"', mm: 16.5, campo: 119.8, aperturas: [2.2], mbps: 80, mbpsReal: null, lento: '1/30 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 12800, 12800)],
+      modos: [Modo('1080p 4:3', '1440×1080', [30, 50, 60], [], 1555200), Modo('FHD', '1920×1080', [30, 50, 60, 100], [], 2073600), Modo('4K', '3840×2160', [30, 50, 60, 100], [], 8294400), Modo('4K 4:3', '3840×2880', [30, 50, 60], [], 11059200), Modo('2.7K vertical', '1512×2688', [30, 50, 60], [], 4064256)]),
+  ]),
+  'neo': Dron('neo', 'Neo', 'Neo, Flip y Spark', 'https://www.dji.com/neo/specs', juegoOficial: null, nota: 'El 4:3 solo sale con la estabilización apagada.', camaras: [
+    Camara('Principal', '1/2"', mm: 14, campo: 117.6, aperturas: [2.8], mbps: 75, mbpsReal: null, lento: '1/30 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('1080p 4:3', '1440×1080', [30, 50, 60], [], 1555200), Modo('FHD', '1920×1080', [30, 50, 60], [], 2073600), Modo('4K', '3840×2160', [30], [], 8294400), Modo('4K 4:3', '3840×2880', [30], [], 11059200), Modo('FHD vertical', '1080×1920', [30, 50, 60], [], 2073600)]),
+  ]),
+  'spark': Dron('spark', 'Spark', 'Neo, Flip y Spark', 'https://www.dji.com/support/product/spark', juegoOficial: null, nota: null, camaras: [
+    Camara('Principal', '1/2.3"', mm: 25, campo: 81.9, aperturas: [2.6], mbps: 24, mbpsReal: null, lento: '2 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 3200, 3200)],
+      modos: [Modo('FHD', '1920×1080', [30], [], 2073600)]),
+  ]),
+  'phantom4prov2': Dron('phantom4prov2', 'Phantom 4 Pro V2.0', 'Phantom', 'https://www.dji.com/support/product/phantom-4-pro-v2', juegoOficial: null, nota: 'En H.265 el 4K llega a 30 cuadros; a 48, 50 y 60 solo en H.264. Con ISO automático llega a 3200.', camaras: [
+    Camara('Principal', '1"', mm: 24, campo: 84, aperturas: [2.8, 4, 5.6, 8, 11], mbps: 100, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('HD', '1280×720', [24, 25, 30, 48, 50, 60, 120], [], 921600), Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30, 48, 50, 60], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400), Modo('4K DCI', '4096×2160', [24, 25, 30, 48, 50, 60], [], 8847360)]),
+  ]),
+  'phantom4pro': Dron('phantom4pro', 'Phantom 4 Pro', 'Phantom', 'https://www.dji.com/support/product/phantom-4-pro', juegoOficial: null, nota: 'En H.265 el 4K llega a 30 cuadros; a 48, 50 y 60 solo en H.264. Con ISO automático llega a 3200.', camaras: [
+    Camara('Principal', '1"', mm: 24, campo: 84, aperturas: [2.8, 4, 5.6, 8, 11], mbps: 100, mbpsReal: null, lento: '8 s', rapido: 8000,
+      perfiles: [Perfil('Normal', 100, 6400, 6400)],
+      modos: [Modo('HD', '1280×720', [24, 25, 30, 48, 50, 60, 120], [], 921600), Modo('FHD', '1920×1080', [24, 25, 30, 48, 50, 60, 120], [], 2073600), Modo('2.7K', '2720×1530', [24, 25, 30, 48, 50, 60], [], 4161600), Modo('4K', '3840×2160', [24, 25, 30, 48, 50, 60], [], 8294400), Modo('4K DCI', '4096×2160', [24, 25, 30, 48, 50], [], 8847360)]),
+  ]),
+};

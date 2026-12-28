@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Boss · which ND filter for your drone</title>
+<meta name="description" content="Free Android app that measures the light and tells you which ND filter to put on your DJI drone.">
+<link rel="icon" href="iconos/icono-192.png">
+<style>
+  :root { --alu:#D7D8D4; --ink:#0E0E0D; --plate:#F4F4F0; --red:#C4261A; --soft:#4A4A47 }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--alu); color:var(--ink); font:17px/1.55 system-ui,sans-serif }
+  main { max-width:680px; margin:0 auto; padding:20px 18px 48px }
+  header { display:flex; flex-wrap:wrap; align-items:center; gap:14px }
+  header img { width:56px; height:56px; border-radius:14px }
+  h1 { font-size:30px; letter-spacing:2px; text-transform:uppercase; margin:0; flex:1 }
+  h2 { font-size:20px; border-top:3px solid var(--ink); padding-top:14px; margin-top:36px }
+  nav button { font:inherit; font-size:14px; background:none; border:2px solid var(--ink); border-radius:6px; padding:6px 10px; min-width:44px; min-height:44px; cursor:pointer }
+  nav button[aria-pressed=true] { background:var(--ink); color:var(--plate) }
+  .get { display:block; text-align:center; background:var(--ink); color:var(--plate); text-decoration:none; font-weight:700; padding:16px; border-radius:10px; margin:22px 0 6px }
+  .small { color:var(--soft); font-size:15px; overflow-wrap:anywhere }
+  .shot { display:block; width:min(300px,100%); margin:24px auto; border:3px solid var(--ink); border-radius:18px }
+  li { margin-bottom:8px }
+  a { color:var(--ink) }
+  :focus-visible { outline:3px solid var(--red); outline-offset:2px }
+  [data-l] { display:none }
+  html[lang=en] [data-l=en], html[lang=es] [data-l=es], html[lang=pt] [data-l=pt] { display:block }
+  html[lang=en] span[data-l=en], html[lang=es] span[data-l=es], html[lang=pt] span[data-l=pt] { display:inline }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="iconos/icono-192.png" alt="">
+  <h1>Lumen Boss</h1>
+  <nav aria-label="Language">
+    <button data-set="en">EN</button> <button data-set="es">ES</button> <button data-set="pt">PT</button>
+  </nav>
+</header>
+
+<a class="get" id="app" href="#install"><span data-l="en">Download for Android</span><span data-l="es">Descargar para Android</span><span data-l="pt">Baixar para Android</span></a>
+<p class="small" id="ver"></p>
+
+<div data-l="en">
+  <p><strong>Point your phone at the scene and it tells you which ND filter to put on your drone.</strong> Free, no ads, no account. By Estudio Aéreo Labs (CAUSA LABS).</p>
+  <img class="shot" src="img/screen-en.png" alt="Lumen Boss main screen: camera, goal, suggested ND filter, shutter, ISO and aperture">
+  <h2 id="install">Install it</h2>
+  <ol>
+    <li>Tap <em>Download for Android</em> on your phone (Android 7 or newer). There is no iPhone version.</li>
+    <li>Open the file. Android asks you to allow installs from your browser: allow it for this once.</li>
+    <li>Open Lumen Boss and allow the camera.</li>
+  </ol>
+  <p>Later versions download by themselves over Wi-Fi. The first time, the app asks you to allow it to install its own updates.</p>
+  <h2>Use it</h2>
+  <ol>
+    <li>Pick your drone and frames per second at the top.</li>
+    <li>Point the camera at what you are going to film and lock the measurement.</li>
+    <li>Choose the goal: cinema (smooth motion blur), sharp, or your own shutter.</li>
+    <li>Put on the filter it shows, then copy shutter and ISO to the drone.</li>
+  </ol>
+  <p>Want something specific? Lock what must stay fixed and the rest adjusts. In ☰ → Settings you choose the filters you own and the language.</p>
+  <h2>Using it with your drone</h2>
+  <p>The app does <strong>not</strong> connect to the drone: you read its advice and set the values on your controller. Two things make it more accurate:</p>
+  <ul>
+    <li><strong>A shot from the drone.</strong> Tap the photo button and pick a photo, or the .SRT subtitle file of a video (turn on video subtitles in your drone's camera settings). The app reads the drone's own exposure from it.</li>
+    <li><strong>Calibration.</strong> ☰ → Settings → calibration with the drone, to match your phone to your drone once.</li>
+  </ul>
+  <p class="small">Measuring with a phone is approximate and can be off by a stop. Check the drone's screen before you record.</p>
+  <h2 id="privacy">Privacy</h2>
+  <p>Lumen Boss collects no data about you: no accounts, ads or analytics. Camera images and the files you pick are read on your phone and are never saved or sent. Your settings stay on the phone. The only connection is to this website, to check for and download new versions; as with any website, the host (Cloudflare) sees your IP address.</p>
+</div>
+
+<div data-l="es">
+  <p><strong>Apunta el celular a la escena y te dice qué filtro ND ponerle a tu dron.</strong> Gratis, sin anuncios y sin cuenta. De Estudio Aéreo Labs (CAUSA LABS).</p>
+  <img class="shot" src="img/screen-es.png" alt="Pantalla principal de Lumen Boss: cámara, meta, filtro ND sugerido, obturador, ISO y apertura">
+  <h2 id="install">Instalarla</h2>
+  <ol>
+    <li>Toca <em>Descargar para Android</em> desde tu celular (Android 7 o más nuevo). No hay versión para iPhone.</li>
+    <li>Abre el archivo. Android pide permitir instalaciones desde tu navegador: permítelo esta vez.</li>
+    <li>Abre Lumen Boss y dale permiso a la cámara.</li>
+  </ol>
+  <p>Las versiones nuevas se bajan solas con Wi-Fi. La primera vez la app te pide permiso para instalar sus propias actualizaciones.</p>
+  <h2>Usarla</h2>
+  <ol>
+    <li>Escoge tu dron y los cuadros por segundo, arriba.</li>
+    <li>Apunta la cámara a lo que vas a grabar y fija la medida.</li>
+    <li>Escoge la meta: cine (con barrido), nítido o tu propio obturador.</li>
+    <li>Pon el filtro que marca y copia obturador e ISO al dron.</li>
+  </ol>
+  <p>¿Buscas algo en particular? Cierra el candado de lo que quieras fijo y lo demás se acomoda. En ☰ → Ajustes escoges los filtros que tienes y el idioma.</p>
+  <h2>Cómo se usa con tu dron</h2>
+  <p>La app <strong>no</strong> se conecta al dron: lees lo que recomienda y pones los valores en tu control. Dos cosas la hacen más exacta:</p>
+  <ul>
+    <li><strong>Una toma del dron.</strong> Toca el botón de foto y escoge una foto, o el archivo de subtítulos .SRT de un video (activa los subtítulos de video en los ajustes de cámara del dron). La app lee de ahí la exposición del propio dron.</li>
+    <li><strong>Calibración.</strong> ☰ → Ajustes → calibración con el dron, para emparejar una vez tu celular con tu dron.</li>
+  </ul>
+  <p class="small">Medir con el celular es aproximado y puede fallar por un paso. Revisa la pantalla del dron antes de grabar.</p>
+  <h2 id="privacy">Aviso de privacidad</h2>
+  <p>Lumen Boss no recoge datos tuyos: sin cuentas, anuncios ni estadísticas. Las imágenes de la cámara y los archivos que escoges se leen en tu celular y no se guardan ni se mandan. Tus ajustes se quedan en el celular. La única conexión es con esta página, para revisar y bajar versiones nuevas; como en cualquier sitio, quien lo hospeda (Cloudflare) ve tu dirección IP.</p>
+</div>
+
+<div data-l="pt">
+  <p><strong>Aponte o celular para a cena e ele diz qual filtro ND colocar no seu drone.</strong> Grátis, sem anúncios e sem conta. Da Estudio Aéreo Labs (CAUSA LABS).</p>
+  <img class="shot" src="img/screen-pt.png" alt="Tela principal do Lumen Boss: câmera, objetivo, filtro ND sugerido, obturador, ISO e abertura">
+  <h2 id="install">Instalar</h2>
+  <ol>
+    <li>Toque em <em>Baixar para Android</em> no celular (Android 7 ou mais novo). Não há versão para iPhone.</li>
+    <li>Abra o arquivo. O Android pede para permitir instalações pelo navegador: permita desta vez.</li>
+    <li>Abra o Lumen Boss e permita a câmera.</li>
+  </ol>
+  <p>As versões novas são baixadas sozinhas no Wi-Fi. Na primeira vez, o app pede permissão para instalar as próprias atualizações.</p>
+  <h2>Usar</h2>
+  <ol>
+    <li>Escolha o drone e os quadros por segundo, no topo.</li>
+    <li>Aponte a câmera para o que vai gravar e trave a medição.</li>
+    <li>Escolha o objetivo: cinema (com borrão), nítido ou seu próprio obturador.</li>
+    <li>Coloque o filtro indicado e copie obturador e ISO para o drone.</li>
+  </ol>
+  <p>Quer algo específico? Trave o que deve ficar fixo e o resto se ajusta. Em ☰ → Ajustes você escolhe os filtros que tem e o idioma.</p>
+  <h2>Como usar com o drone</h2>
+  <p>O app <strong>não</strong> se conecta ao drone: você lê a recomendação e ajusta os valores no controle. Duas coisas deixam o resultado mais exato:</p>
+  <ul>
+    <li><strong>Uma captura do drone.</strong> Toque no botão de foto e escolha uma foto, ou o arquivo de legendas .SRT de um vídeo (ative as legendas de vídeo nos ajustes de câmera do drone). O app lê dali a exposição do próprio drone.</li>
+    <li><strong>Calibração.</strong> ☰ → Ajustes → calibração com o drone, para ajustar uma vez o celular ao drone.</li>
+  </ul>
+  <p class="small">Medir com o celular é aproximado e pode errar um ponto. Confira a tela do drone antes de gravar.</p>
+  <h2 id="privacy">Privacidade</h2>
+  <p>O Lumen Boss não coleta dados sobre você: sem contas, anúncios ou estatísticas. As imagens da câmera e os arquivos escolhidos são lidos no celular e nunca são salvos nem enviados. Seus ajustes ficam no celular. A única conexão é com este site, para verificar e baixar versões novas; como em qualquer site, quem o hospeda (Cloudflare) vê o seu endereço IP.</p>
+</div>
+
+<p class="small">
+  <a href="https://github.com/causa-labs/lumen-boss">GitHub · MIT</a><br>
+  <span data-l="en">Independent project, not affiliated with DJI.</span><span data-l="es">Proyecto independiente, sin relación con DJI.</span><span data-l="pt">Projeto independente, sem vínculo com a DJI.</span>
+</p>
+</main>
+<script>
+const names = { en:'en', es:'es', pt:'pt' };
+function setLang(l) {
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
+  // Each language repeats the section ids; only the visible one keeps them, so #install and #privacy land right.
+  document.querySelectorAll('h2[data-id]').forEach(h => h.removeAttribute('id'));
+  document.querySelectorAll('div[data-l="' + l + '"] h2[data-id]').forEach(h => h.id = h.dataset.id);
+}
+document.querySelectorAll('h2[id]').forEach(h => h.dataset.id = h.id);
+document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => { localStorage.setItem('lang', b.dataset.set); setLang(b.dataset.set); });
+setLang(names[localStorage.getItem('lang')] || names[navigator.language.slice(0, 2)] || 'en');
+if (['#install', '#privacy'].includes(location.hash)) document.getElementById(location.hash.slice(1)).scrollIntoView();
+// The button points at the newest published APK.
+fetch('app/android.json', { cache:'no-store' }).then(r => r.ok ? r.json() : null).then(j => {
+  if (!j) return;
+  document.getElementById('app').href = 'app/' + j.apk;
+  document.getElementById('ver').textContent = 'v' + j.nombre + ' · ' + (j.bytes / 1048576).toFixed(1) + ' MB · SHA-256 ' + j.sha256;
+}).catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+// Revisión de compatibilidad Android (CAUSA LABS). Corre sola al terminar de compilar en release y detiene
+// la compilación si la app se quedó atrás en algo que pide Google Play:
+//   1. targetSdk menor que TARGET_MINIMO (subir el número cuando Google suba el requisito, cada agosto).
+//   2. Alguna biblioteca nativa de 64 bits sin soporte de páginas de 16 KB.
+// Para compilar de todos modos (solo avisa): variable de entorno SIN_REVISION_COMPAT=1.
+// Para revisar un APK o AAB ya hecho: gradlew revisaApk -PcompatArchivo=ruta
+// No revisa la alineación dentro del zip (de eso se encarga el Android Gradle Plugin 8.5.1 o posterior).
+
+def TARGET_MINIMO = 36 // Android 16, obligatorio en Google Play desde el 2026-08-31
+def PAGINA = 16384L
+
+def alineacion = { byte[] d ->
+    def b = java.nio.ByteBuffer.wrap(d).order(java.nio.ByteOrder.LITTLE_ENDIAN)
+    int inicio = (int) b.getLong(32)
+    int tam = b.getShort(54) & 0xffff
+    int n = b.getShort(56) & 0xffff
+    long minimo = Long.MAX_VALUE
+    for (int k = 0; k < n; k++) {
+        int p = inicio + k * tam
+        if (b.getInt(p) == 1) minimo = Math.min(minimo, b.getLong(p + 48)) // 1 = segmento que se carga en memoria
+    }
+    return minimo
+}
+
+def bibliotecasMal = { File archivo ->
+    def mal = []
+    def zip = new java.util.zip.ZipFile(archivo)
+    try {
+        zip.entries().each { e ->
+            if (e.name.endsWith('.so') && (e.name.contains('arm64-v8a/') || e.name.contains('x86_64/'))) {
+                def d = zip.getInputStream(e).bytes
+                if (d.length > 64 && d[0] == 0x7f && d[4] == 2) {
+                    long a = alineacion(d)
+                    if (a < PAGINA) mal << "${e.name} (alineada a ${a}, faltan ${PAGINA})"
+                }
+            }
+        }
+    } finally {
+        zip.close()
+    }
+    return mal
+}
+
+def revisar = { List<File> archivos, boolean conTarget ->
+    def fallas = []
+    if (conTarget) {
+        int target = project.android.defaultConfig.targetSdkVersion?.apiLevel ?: 0
+        if (target < TARGET_MINIMO) fallas << "targetSdk ${target}: Google Play pide ${TARGET_MINIMO}."
+    }
+    if (archivos.isEmpty()) fallas << 'No encontré el APK o AAB para revisarlo.'
+    archivos.each { f -> bibliotecasMal(f).each { fallas << "${f.name}: ${it}" } }
+    if (fallas) {
+        def texto = 'REVISIÓN DE COMPATIBILIDAD ANDROID: no pasa.\n  - ' + fallas.join('\n  - ')
+        if (System.getenv('SIN_REVISION_COMPAT') == '1') logger.warn(texto) else throw new GradleException(texto)
+    } else {
+        println "Revisión de compatibilidad Android: bien (${archivos*.name.join(', ')})."
+    }
+}
+
+['assemble': ['apk', '.apk'], 'bundle': ['bundle', '.aab']].each { verbo, salida ->
+    def revision = tasks.register("revisaCompat${verbo.capitalize()}") {
+        doLast {
+            def dir = layout.buildDirectory.dir("outputs/${salida[0]}/release").get().asFile
+            revisar((dir.listFiles()?.findAll { it.name.endsWith(salida[1]) } ?: []) as List, true)
+        }
+    }
+    tasks.matching { it.name == "${verbo}Release" }.configureEach { finalizedBy(revision) }
+}
+
+tasks.register('revisaApk') {
+    doLast { revisar([file(project.property('compatArchivo'))], false) }
+}

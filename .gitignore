@@ -1,0 +1,6 @@
+public/
+entregas/
+.wrangler/
+*.jks
+*.keystore
+key.properties
