@@ -23,6 +23,8 @@ flutter build apk --release --target-platform android-arm,android-arm64,android-
 
 Without `movil/android/key.properties` the APK is signed with the debug key. If you distribute your own version, change the application ID, the update address (`Actualizador.kt`), the name and the icon.
 
+`flutter run` and debug builds install a separate test app, "Lumen Boss Dev". See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+
 ## Layout
 
 | Folder | What |

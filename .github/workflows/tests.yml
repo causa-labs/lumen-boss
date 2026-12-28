@@ -1,0 +1,21 @@
+name: tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.32.0
+      - run: node tools/drones.mjs --revisar
+      - run: flutter pub get
+        working-directory: movil
+      - run: flutter test
+        working-directory: movil

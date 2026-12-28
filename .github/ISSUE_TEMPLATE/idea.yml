@@ -1,0 +1,9 @@
+name: Idea
+description: Suggest a feature / Proponer una función
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like and why? / ¿Qué te gustaría y para qué?
+    validations:
+      required: true

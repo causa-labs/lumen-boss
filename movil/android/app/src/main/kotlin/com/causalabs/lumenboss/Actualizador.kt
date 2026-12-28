@@ -73,6 +73,8 @@ object Actualizador {
     /** Pregunta a la bodega y, si hay versión nueva, la baja. Llamar desde un hilo que no sea el de la pantalla. */
     fun revisar(ctx: Context, conDatos: Boolean) {
         if (ocupado || estado == "instalando") return
+        // La app de pruebas (.dev) no se actualiza desde la página pública.
+        if (ctx.packageName.endsWith(".dev")) { anota("Versión de pruebas: no se actualiza sola"); return }
         ocupado = true
         try {
             estado = "revisando"
