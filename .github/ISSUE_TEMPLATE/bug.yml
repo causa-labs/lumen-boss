@@ -1,0 +1,15 @@
+name: Bug / Falla
+description: Something does not work / Algo no funciona
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened? / ¿Qué pasó?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Phone, Android version, app version / Teléfono, Android, versión
+  - type: input
+    attributes:
+      label: Drone / Dron

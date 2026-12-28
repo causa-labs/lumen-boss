@@ -12,3 +12,5 @@ Apunta el celular a la escena y te dice qué filtro ND ponerle a tu dron DJI. Gr
 No se conecta al dron y no tiene relación con DJI.
 
 Cómo compilar y qué hay en cada carpeta: [README.md](README.md). Licencia [MIT](LICENSE); el nombre, el icono y las letras no van incluidos.
+
+Las compilaciones de prueba se instalan aparte, como «Lumen Boss Dev». Cómo colaborar: [CONTRIBUTING.md](CONTRIBUTING.md). Qué cambió: [CHANGELOG.md](CHANGELOG.md).

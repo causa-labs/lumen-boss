@@ -29,6 +29,7 @@ android {
         targetSdk = 36
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["appName"] = "Lumen Boss"
     }
 
     // Un solo APK para celulares de 32 y 64 bits. Las bibliotecas van comprimidas porque Cloudflare Pages
@@ -48,7 +49,15 @@ android {
         }
     }
 
+    // Debug and profile builds are the test app: "Lumen Boss Dev" installs next to the real one.
     buildTypes {
+        listOf("debug", "profile").forEach {
+            maybeCreate(it).apply {
+                applicationIdSuffix = ".dev"
+                versionNameSuffix = "-dev"
+                manifestPlaceholders["appName"] = "Lumen Boss Dev"
+            }
+        }
         release {
             signingConfig = signingConfigs.getByName(if (keyFile.exists()) "release" else "debug")
         }

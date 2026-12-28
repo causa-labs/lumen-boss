@@ -7,7 +7,7 @@
     <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <application
-        android:label="Lumen Boss"
+        android:label="${appName}"
         android:allowBackup="false"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
